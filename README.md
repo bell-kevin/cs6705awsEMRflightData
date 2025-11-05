@@ -2,6 +2,19 @@
 
 # 
 
+the graphs below are screenshots from the jupyter notebook:
+
+![p](https://github.com/bell-kevin/cs6705awsEMRflightData/blob/main/Screenshot%202025-11-04%20184508.png)
+
+
+![p](https://github.com/bell-kevin/cs6705awsEMRflightData/blob/main/Screenshot%202025-11-04%20184447.png)
+
+
+![p](https://github.com/bell-kevin/cs6705awsEMRflightData/blob/main/Screenshot%202025-11-04%20184434.png)
+
+
+![p](https://github.com/bell-kevin/cs6705awsEMRflightData/blob/main/Screenshot%202025-11-04%20184415.png)
+
 
 Skip To Content
 Dashboard
